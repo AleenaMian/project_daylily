@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "19689988899",
+    "project_id": "projectdaylily-e3672",
+    "storage_bucket": "projectdaylily-e3672.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19689988899:android:d4a386bd0747b3b9fca296",
+        "android_client_info": {
+          "package_name": "com.example.project_daylily"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS367TYTgn21SSI1pwocMmfmOhFUpbi4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
